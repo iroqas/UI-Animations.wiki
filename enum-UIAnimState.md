@@ -1,7 +1,6 @@
 ```mermaid
 classDiagram
 
-
 class UIAnimState{
     	<<enumeration>>
     	SHOWN
@@ -10,6 +9,7 @@ class UIAnimState{
     	TRANSITIONING_TO_HIDE
 }
 ```
+
 
 
 
