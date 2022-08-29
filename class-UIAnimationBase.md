@@ -1,4 +1,8 @@
 Welcome to the UI-Animations wiki!
+# Introduction
+The UIAnimationiBase is the base class of any UI animation script. This allows having a common interface for all UI animations.
+
+# Diagram
 
 ```mermaid
 classDiagram
@@ -7,17 +11,9 @@ class UIAnimationBase{
 	+LeanTweenType easeIn
 	+LeanTweenType easeOut
 	+UIAnimStatestate
+	+FindTarget()
     	+Show(float animDelay, float animLength, Canvas canvas, GameObject target, UnityAction onFinish)*
     	+Hide(float animDelay, float animLength, Canvas canvas, GameObject target, UnityAction onFinish)*
-}
-
-class UIAnimationBase:::abstract{
-<<Abstract Class>>
-	+LeanTweenType easeIn
-	+LeanTweenType easeOut
-	+UIAnimStatestate
-    	+Show(float animDelay, float animLength, Canvas canvas, GameObject target, UnityAction onFinish)
-    	+Hide(float animDelay, float animLength, Canvas canvas, GameObject target, UnityAction onFinish)
 }
 
 class UIAnimState{
@@ -31,3 +27,7 @@ class UIAnimState{
 UIAnimationBase *-- UIAnimState
 
 ```
+
+# Elements explained
+
+## 
