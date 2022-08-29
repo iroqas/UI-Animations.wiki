@@ -17,7 +17,7 @@ class UIAnimationBase{
 <<Abstract Class>>
 	+LeanTweenType easeIn
 	+LeanTweenType easeOut
-	+UIAnimStatestate
+	+UIAnimState state
 	+FindTarget()
     	+Show(float animDelay, float animLength, Canvas canvas, GameObject target, UnityAction onFinish)*
     	+Hide(float animDelay, float animLength, Canvas canvas, GameObject target, UnityAction onFinish)*
@@ -46,3 +46,8 @@ Allows choosing which kind of ease will be used to handle the transition from **
 
 ### LeanTeenType easeOut
 Allows choosing which kind of ease will be used to handle the transition from **shown** to **hidden**.
+
+### UIAnimState state
+Represents the current state of the animation. Check details [here](## Enum UIAnimState).
+
+## Enum UIAnimState
