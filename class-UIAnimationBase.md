@@ -2,7 +2,7 @@ Welcome to the UI-Animations wiki!
 # Introduction
 The UIAnimationiBase is the base class of any UI animation script. This allows having a common interface for all UI animations.
 
-#Dependencies
+# Dependencies
 * Requires LeanTween asset.
 
 # Diagram
