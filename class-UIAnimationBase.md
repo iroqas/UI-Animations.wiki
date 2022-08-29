@@ -28,10 +28,6 @@ class UIAnimationBase{
 
 class UIAnimState{
     	<<enumeration>>
-    	SHOWN
-    	HIDDEN
-    	TRANSITIONING_TO_SHOW
-    	TRANSITIONING_TO_HIDE
 }
 
 MonoBehaviour <|-- UIAnimationBase 
