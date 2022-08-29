@@ -9,6 +9,10 @@ The UIAnimationiBase is the base class of any UI animation script. This allows h
 
 ```mermaid
 classDiagram
+
+class MonoBehaviour
+
+
 class UIAnimationBase{
 <<Abstract Class>>
 	+LeanTweenType easeIn
@@ -27,6 +31,7 @@ class UIAnimState{
     	TRANSITIONING_TO_HIDE
 }
 
+MonoBehaviour <|-- UIAnimationBase 
 UIAnimationBase *-- UIAnimState
 
 ```
@@ -36,4 +41,8 @@ UIAnimationBase *-- UIAnimState
 ## class UIAnimationBase
 This class represents the abstraction of a UI animation.
 
-### Lean
+### LeanTeenType easeIn
+Allows choosing which kind of ease will be used to handle the transition from **hidden** to **shown**.
+
+### LeanTeenType easeOut
+Allows choosing which kind of ease will be used to handle the transition from **shown** to **hidden**.
