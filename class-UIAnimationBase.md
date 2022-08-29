@@ -48,6 +48,6 @@ Allows choosing which kind of ease will be used to handle the transition from **
 Allows choosing which kind of ease will be used to handle the transition from **shown** to **hidden**.
 
 ### UIAnimState state
-Represents the current state of the animation. Check details [here](## Enum UIAnimState).
+Represents the current state of the animation. Check details [here](##Enum-UIAnimState).
 
 ## Enum UIAnimState
