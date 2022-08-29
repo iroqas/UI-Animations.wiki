@@ -1,4 +1,6 @@
-Welcome to the UI-Animations wiki!
+
+
+
 # Introduction
 The UIAnimationiBase is the base class of any UI animation script. This allows having a common interface for all UI animations.
 
@@ -39,22 +41,22 @@ UIAnimationBase *-- UIAnimState
 
 # Elements explained
 
-## class UIAnimationBase
+## public class UIAnimationBase
 This class represents the abstraction of a UI animation.
 
-### LeanTeenType easeIn
+### public LeanTeenType easeIn
 Allows choosing which kind of ease will be used to handle the transition from **hidden** to **shown**.
 
-### LeanTeenType easeOut
+### public LeanTeenType easeOut
 Allows choosing which kind of ease will be used to handle the transition from **shown** to **hidden**.
 
-### UIAnimState state
+### public UIAnimState state
 Represents the current state of the animation. Check details [here](##Enum-UIAnimState).
 
-### <<abstract>> void GetTarget()
+### _public abstract void GetTarget()_
 Returns the target of the animation. This is usually the GameObject's reference that contains the UI Animation script.
 
-### <<abstract>> void Show(float animDelay, float animLength, Canvas canvas, GameObject target, UnityAction onFinish)
+### _public abstract void Show(float animDelay, float animLength, Canvas canvas, GameObject target, UnityAction onFinish)_
 Triggers the transition from Hidden to Shown. 
 
 * _float animDelay_: Time to wait before animation starts.
@@ -63,7 +65,7 @@ Triggers the transition from Hidden to Shown.
 * _UnityAction onFinish_: Callback that will be called when the animation is finished.
 
 
-### <<abstract>> void Hide(float animDelay, float animLength, Canvas canvas, GameObject target, UnityAction onFinish)
+### _public abstract void Hide(float animDelay, float animLength, Canvas canvas, GameObject target, UnityAction onFinish)_
 Triggers the transition from Shown to Hidden. 
 
 * _float animDelay_: Time to wait before animation starts.
@@ -72,4 +74,3 @@ Triggers the transition from Shown to Hidden.
 * _UnityAction onFinish_: Callback that will be called when the animation is finished.
 
 
-## Enum UIAnimState
